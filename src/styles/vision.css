@@ -1,0 +1,80 @@
+/* Vision Section */
+.vision-section {
+  background: var(--gradient-section-4);
+  background-attachment: fixed;
+}
+
+.vision-intro {
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-3xl);
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+.vision-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: var(--spacing-xl);
+  padding: 0 var(--spacing-xl);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.vision-card {
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-xl);
+  border: var(--border-width-sm) solid var(--border-color);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.vision-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px) scale(1.01);
+  border-color: var(--primary-color);
+  background: var(--gradient-card);
+}
+
+.vision-icon {
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.vision-card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.vision-description {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  flex: 1;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .vision-gallery {
+    grid-template-columns: 1fr;
+    padding: 0 var(--spacing-lg);
+  }
+
+  .vision-card {
+    padding: var(--spacing-lg);
+  }
+
+  .vision-intro {
+    font-size: 1rem;
+    margin-bottom: var(--spacing-2xl);
+  }
+}
